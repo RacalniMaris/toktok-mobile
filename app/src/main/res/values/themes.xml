@@ -1,0 +1,43 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme — Golden/Amber brand -->
+    <style name="Base.Theme.TokTokFood" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/amber_primary</item>
+        <item name="colorPrimaryDark">@color/amber_dark</item>
+        <item name="colorAccent">@color/amber_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:navigationBarColor">@color/bg_light</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+        <item name="android:windowBackground">@color/bg_light</item>
+    </style>
+
+    <style name="Theme.TokTokFood" parent="Base.Theme.TokTokFood" />
+
+    <!-- Launcher splash: cream field + light system bars -->
+    <style name="Theme.TokTokFood.Splash" parent="Theme.TokTokFood">
+        <item name="android:windowBackground">@color/splash_cream_bg</item>
+        <item name="android:statusBarColor">@color/splash_cream_bg</item>
+        <item name="android:navigationBarColor">@color/splash_cream_bg</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="Theme.TokTokFood.Auth" parent="Theme.TokTokFood">
+        <item name="android:windowBackground">@drawable/bg_auth_cream_gradient</item>
+        <item name="android:statusBarColor">@color/auth_status_bar</item>
+        <item name="android:navigationBarColor">@color/auth_gradient_bottom</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="27">true</item>
+    </style>
+
+    <style name="AdminDashboardRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:paddingHorizontal">18dp</item>
+        <item name="android:paddingVertical">16dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:gravity">center_vertical</item>
+    </style>
+</resources>

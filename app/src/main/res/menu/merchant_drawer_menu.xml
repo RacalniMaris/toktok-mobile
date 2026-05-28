@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_merchant_dashboard"
+            android:icon="@drawable/ic_dashboard_more"
+            android:title="@string/merchant_nav_dashboard" />
+        <item
+            android:id="@+id/nav_merchant_orders"
+            android:icon="@drawable/ic_delivery"
+            android:title="@string/merchant_nav_orders" />
+        <item
+            android:id="@+id/nav_merchant_add_item"
+            android:icon="@drawable/ic_food"
+            android:title="@string/merchant_nav_add_item" />
+        <item
+            android:id="@+id/nav_merchant_view_items"
+            android:icon="@drawable/ic_nav_list"
+            android:title="@string/merchant_nav_view_items" />
+    </group>
+    <item
+        android:id="@+id/nav_merchant_logout"
+        android:icon="@drawable/ic_nav_person"
+        android:title="@string/merchant_log_out" />
+</menu>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_card"
+    android:orientation="vertical">
+
+    <include layout="@layout/nav_merchant_drawer_header" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:paddingVertical="8dp">
+
+        <include
+            android:id="@+id/rowNavDashboard"
+            layout="@layout/item_merchant_nav_row" />
+
+        <include
+            android:id="@+id/rowNavOrders"
+            layout="@layout/item_merchant_nav_row" />
+
+        <include
+            android:id="@+id/rowNavAddItem"
+            layout="@layout/item_merchant_nav_row" />
+
+        <include
+            android:id="@+id/rowNavViewItems"
+            layout="@layout/item_merchant_nav_row" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/divider" />
+
+    <include
+        android:id="@+id/rowNavLogout"
+        layout="@layout/item_merchant_nav_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp" />
+</LinearLayout>

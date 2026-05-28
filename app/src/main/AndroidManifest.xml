@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".TokTokFoodApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.TokTokFood"
+        tools:targetApi="31">
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="@string/google_maps_key" />
+        <activity
+            android:name=".TrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".OrderConfirmationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CheckOutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AccountMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FoodBrowseActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddressChangeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RestaurantListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ActivitiesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CreateAccountActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".MerchantCreateAccountActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".MerchantSubmitApprovalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminMerchantRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminMerchantRequestDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MerchantDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MerchantLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".RiderDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RiderLoginActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".RiderCreateAccountActivity"
+            android:exported="false"
+            android:theme="@style/Theme.TokTokFood.Auth" />
+        <activity
+            android:name=".RiderApplicationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RiderOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MerchantOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MerchantProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MerchantProductEditActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminRiderRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminRiderRequestDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminDispatchActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminAllOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.TokTokFood.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
